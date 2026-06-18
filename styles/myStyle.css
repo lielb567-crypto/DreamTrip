@@ -1,0 +1,415 @@
+﻿*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Rubik', sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:linear-gradient(135deg, #0d6efd, #6fb8ff);
+    color:white;
+    text-align:center;
+    padding:18px 20px;
+}
+
+header h1{
+    font-size:2.2rem;
+    letter-spacing:1px;
+    margin-bottom:2px;
+}
+
+header p{
+    font-size:1rem;
+    margin:0;
+}
+
+nav{
+    background:linear-gradient(90deg, #073b7a, #1d5fbf);
+    box-shadow:0 8px 24px rgba(0,0,0,0.22);
+    position:relative;
+    z-index:50;
+}
+
+.mainNav{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    margin:0;
+    padding:0;
+}
+
+.mainNav li{
+    position:relative;
+    margin:12px;
+}
+
+.mainNav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:8px 14px;
+    display:block;
+    border-radius:20px;
+}
+
+.mainNav a:hover{
+    background:rgba(255,255,255,0.15);
+    text-decoration:none;
+}
+
+.dropdownMenu{
+    display:none;
+    position:absolute;
+    top:100%;
+    right:0;
+    background:white;
+    list-style:none;
+    min-width:160px;
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.18);
+    z-index:100;
+
+    overflow:hidden;
+}
+
+.dropdown:hover .dropdownMenu{
+    display:block;
+}
+
+.dropdownMenu li{
+    margin:0;
+}
+
+.dropdownMenu a{
+    color:#084298;
+    padding:12px;
+    white-space:nowrap;
+    display:block;
+}
+
+.dropdownMenu a:hover{
+    background:#f0f4ff;
+    text-decoration:none;
+}
+
+.notActive{
+    cursor:not-allowed;
+}
+
+.hero{
+    background-image:url("../images/hero.jpg");
+    background-size:cover;
+    background-position:center center;
+    height:500px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+}
+
+.hero h2,
+.hero p,
+.hero a{
+    position:relative;
+    z-index:1;
+}
+
+.hero h2{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    max-width:700px;
+    padding:0 20px;
+}
+
+.heroButton{
+    margin-top:25px;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+.heroButton:hover{
+    background:#084298;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin:40px 20px;
+}
+
+.card{
+    background:white;
+    width:320px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.card p{
+    margin-bottom:15px;
+}
+
+.card a{
+    display:inline-block;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:5px;
+}
+
+.card a:hover{
+    background:#084298;
+}
+
+.content{
+    max-width:1000px;
+    margin:auto;
+    padding:30px;
+}
+
+.content h2{
+    color:#0d6efd;
+    margin-bottom:20px;
+}
+
+.content h3{
+    margin-top:25px;
+    margin-bottom:10px;
+}
+
+.content p{
+    margin-bottom:15px;
+}
+
+.content img{
+    width:100%;
+    max-width:700px;
+    height:350px;
+    object-fit:cover;
+    display:block;
+    margin:25px auto;
+    border-radius:10px;
+}
+
+.breadcrumbs{
+    background:#e9ecef;
+    padding:12px;
+    margin:20px;
+    border-radius:6px;
+}
+
+form{
+    max-width:700px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+form label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+form input,
+form select,
+form textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+form fieldset{
+    margin-top:20px;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+form legend{
+    font-weight:bold;
+}
+
+.checkboxRow{
+    margin-top:20px;
+}
+
+.checkboxRow input{
+    width:auto;
+    margin-left:10px;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#084298;
+}
+
+.radioGroup{
+    margin-top:10px;
+}
+
+.radioRow{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:10px 0;
+}
+
+.radioRow input{
+    width:auto;
+    margin:0;
+}
+
+.radioRow label{
+    margin:0;
+    font-weight:normal;
+}
+
+.siteMapList{
+    margin:30px;
+}
+
+.siteMapList ul{
+    margin-right:30px;
+    margin-top:10px;
+}
+
+.siteMapList li{
+    margin:10px 0;
+}
+
+.siteMapList a{
+    color:#0d6efd;
+    font-weight:bold;
+}
+
+aside{
+    background:#eaf3ff;
+    padding:20px;
+    border-right:5px solid #0d6efd;
+    margin:25px 0;
+    border-radius:8px;
+}
+
+.aboutPage{
+    text-align:center;
+}
+
+.aboutLinks{
+    list-style-position:inside;
+    margin:20px 0;
+}
+
+.aboutBottom{
+    text-align:center;
+    margin-top:40px;
+}
+
+.aboutBottom a{
+    display:block;
+    margin-bottom:15px;
+}
+
+.hitLogo{
+    width:120px !important;
+    height:auto !important;
+    max-width:120px;
+    object-fit:contain !important;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media (max-width:768px){
+
+    .mainNav{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .dropdownMenu{
+        position:static;
+        margin-top:5px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    .hero h2{
+        font-size:2rem;
+    }
+
+    .content img{
+        height:250px;
+    }
+}
